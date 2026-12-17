@@ -65,7 +65,7 @@ export default function WatermarkPage() {
     canvas.height = imgEl.naturalHeight * scale;
     const ctx = canvas.getContext("2d")!;
     ctx.drawImage(imgEl, 0, 0, canvas.width, canvas.height);
-    const safe = sanitizeWatermarkText(text);
+    const safe = sanitizeWatermarkText(text).trim();
     const scaledFont = Math.round(fontSize * scale);
     ctx.font = `bold ${scaledFont}px sans-serif`;
     ctx.globalAlpha = opacity / 100;
@@ -91,7 +91,7 @@ export default function WatermarkPage() {
     canvas.height = imgEl.naturalHeight;
     const ctx = canvas.getContext("2d")!;
     ctx.drawImage(imgEl, 0, 0);
-    const safe = sanitizeWatermarkText(text);
+    const safe = sanitizeWatermarkText(text).trim();
     ctx.font = `bold ${fontSize}px sans-serif`;
     ctx.globalAlpha = opacity / 100;
     ctx.fillStyle = color;
