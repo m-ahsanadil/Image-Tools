@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CONTACT_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact — ImageTools",
@@ -14,12 +15,14 @@ export default function ContactPage() {
       </p>
       <div className="rounded-xl border border-gray-200 dark:border-gray-700 p-6 space-y-4">
         <div>
-          <p className="text-sm font-medium text-gray-700 dark:text-gray-300">Email us at:</p>
+          <p className="text-sm font-medium text-gray-700 dark:text-gray-300">Contact via GitHub:</p>
           <a
-            href="mailto:hello@imagetools.app"
+            href={CONTACT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline font-medium"
           >
-            hello@imagetools.app
+            Open an issue on GitHub
           </a>
         </div>
         <div>

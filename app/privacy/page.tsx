@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CONTACT_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — ImageTools",
@@ -74,9 +75,14 @@ export default function PrivacyPage() {
       <section className="space-y-3">
         <h2 className="text-xl font-semibold text-gray-900 dark:text-white">6. Contact</h2>
         <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-          For privacy questions, email{" "}
-          <a href="mailto:privacy@imagetools.app" className="text-blue-600 dark:text-blue-400 underline">
-            privacy@imagetools.app
+          For privacy questions, contact us via{" "}
+          <a
+            href={CONTACT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 dark:text-blue-400 underline"
+          >
+            GitHub
           </a>
           .
         </p>
