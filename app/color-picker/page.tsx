@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback, useRef } from "react";
+import { useState, useCallback, useRef, useEffect } from "react";
 import ToolLayout from "@/components/ToolLayout";
 import DropZone from "@/components/DropZone";
 import toast from "react-hot-toast";
@@ -41,19 +41,22 @@ export default function ColorPickerPage() {
     if (!f) return;
     setPicked(null);
     const img = new Image();
-    img.onload = () => {
-      setImgEl(img);
-      if (!canvasRef.current) return;
-      const canvas = canvasRef.current;
-      const maxW = Math.min(img.naturalWidth, 700);
-      const scale = maxW / img.naturalWidth;
-      canvas.width = img.naturalWidth * scale;
-      canvas.height = img.naturalHeight * scale;
-      const ctx = canvas.getContext("2d");
-      if (ctx) ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-    };
+    img.onload = () => setImgEl(img);
     img.src = URL.createObjectURL(f);
   }, []);
+
+  // The canvas is only rendered once an image is set, so draw after render;
+  // drawing inside onload ran before the canvas existed (blank canvas, black picks).
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!imgEl || !canvas) return;
+    const maxW = Math.min(imgEl.naturalWidth, 700);
+    const scale = maxW / imgEl.naturalWidth;
+    canvas.width = imgEl.naturalWidth * scale;
+    canvas.height = imgEl.naturalHeight * scale;
+    const ctx = canvas.getContext("2d");
+    if (ctx) ctx.drawImage(imgEl, 0, 0, canvas.width, canvas.height);
+  }, [imgEl]);
 
   const handleCanvasClick = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current;
