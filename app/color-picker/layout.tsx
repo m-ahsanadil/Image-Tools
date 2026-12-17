@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Color Picker — Get HEX, RGB, HSL from Any Image",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Color Picker — ImageTools",
     description: "Pick any color from an image and get HEX, RGB, HSL.",
-    url: "https://imagetools.app/color-picker",
+    url: `${SITE_URL}/color-picker`,
   },
 };
 

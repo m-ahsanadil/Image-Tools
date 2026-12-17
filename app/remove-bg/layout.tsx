@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Background Remover — Remove Image Background Free",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Background Remover — ImageTools",
     description: "AI-powered background removal. Use your own remove.bg API key.",
-    url: "https://imagetools.app/remove-bg",
+    url: `${SITE_URL}/remove-bg`,
   },
 };
 

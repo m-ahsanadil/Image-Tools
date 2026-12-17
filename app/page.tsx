@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "ImageTools — Free Online Image Utilities",
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ImageTools — Free Online Image Utilities",
     description: "10 free browser-based image tools. No uploads, 100% private.",
-    url: "https://imagetools.app",
+    url: SITE_URL,
   },
 };
 

@@ -4,11 +4,12 @@ import "./globals.css";
 import Link from "next/link";
 import Script from "next/script";
 import { Toaster } from "react-hot-toast";
+import { SITE_URL } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://imagetools.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "ImageTools — Free Online Image Utilities",
     template: "%s | ImageTools",
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://imagetools.app",
+    url: SITE_URL,
     siteName: "ImageTools",
   },
   twitter: {

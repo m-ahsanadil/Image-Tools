@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Format Converter — Convert to JPG, PNG, WebP, AVIF",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Image Format Converter — ImageTools",
     description: "Batch convert images to any format. Download as ZIP.",
-    url: "https://imagetools.app/convert",
+    url: `${SITE_URL}/convert`,
   },
 };
 

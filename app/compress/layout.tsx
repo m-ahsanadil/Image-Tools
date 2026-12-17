@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Compressor — Reduce Image File Size Online Free",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Image Compressor — ImageTools",
     description: "Compress images without visible quality loss, right in your browser.",
-    url: "https://imagetools.app/compress",
+    url: `${SITE_URL}/compress`,
   },
 };
 

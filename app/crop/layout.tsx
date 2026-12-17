@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Crop & Rotate Image Online Free",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Crop & Rotate — ImageTools",
     description: "Interactive drag-to-crop with rotation and flip.",
-    url: "https://imagetools.app/crop",
+    url: `${SITE_URL}/crop`,
   },
 };
 

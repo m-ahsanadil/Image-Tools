@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image to Base64 Encoder — Free Online Tool",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Image to Base64 — ImageTools",
     description: "Encode images to Base64 strings with one click.",
-    url: "https://imagetools.app/base64",
+    url: `${SITE_URL}/base64`,
   },
 };
 

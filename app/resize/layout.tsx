@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Resizer — Resize Images to Exact Dimensions",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Image Resizer — ImageTools",
     description: "Resize images to any dimension while keeping aspect ratio.",
-    url: "https://imagetools.app/resize",
+    url: `${SITE_URL}/resize`,
   },
 };
 

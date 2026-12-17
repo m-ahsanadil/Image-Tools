@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "EXIF Viewer — Read & Strip Image Metadata Online",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "EXIF Viewer — ImageTools",
     description: "Read camera metadata and strip GPS from photos.",
-    url: "https://imagetools.app/exif",
+    url: `${SITE_URL}/exif`,
   },
 };
 

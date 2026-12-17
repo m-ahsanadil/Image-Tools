@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Bulk Image Renamer — Rename Multiple Images with a Pattern",
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Bulk Image Renamer — ImageTools",
     description: "Rename multiple images with a pattern and download as ZIP.",
-    url: "https://imagetools.app/rename",
+    url: `${SITE_URL}/rename`,
   },
 };
 
