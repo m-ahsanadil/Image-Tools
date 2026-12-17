@@ -84,7 +84,7 @@ export default function PrivacyPage() {
           >
             GitHub
           </a>
-          .
+          . Issues there are public, so please don&apos;t include personal information in them.
         </p>
       </section>
     </main>
